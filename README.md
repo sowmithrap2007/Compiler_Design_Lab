@@ -1,8 +1,6 @@
 
 # CS4501 – Compiler Design Lab
 
-**Chennai Institute of Technology**
-Department of Computer Science & Engineering
 
 This repository contains the source code and sample outputs for the Compiler Design laboratory experiments, implemented using **C, LEX, and YACC**.
 
